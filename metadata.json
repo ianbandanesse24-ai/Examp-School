@@ -1,0 +1,6 @@
+{
+  "name": "UjianAman",
+  "description": "Aplikasi web ujian online responsif (PWA) dengan sistem pengawasan realtime dan keamanan berlapis.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
